@@ -1,0 +1,18 @@
+#method
+
+class Car:
+
+    #used to initialize attribute used in the class
+    def __init__(self, name, brand, no_of_tyres):
+        self.name = name
+        self.brand = brand
+        self.no_of_tyres = no_of_tyres
+    def accelerate(self):
+        print(f"{self.name} is Accelerating.............")
+
+
+ferrari = Car(name="Ferrari", brand="Mode23", no_of_tyres=4)
+ferrari_2 = Car(name="Samuel's Ferrari", brand="Mode23", no_of_tyres=7)
+
+print(ferrari.accelerate())
+print(ferrari_2.name)
